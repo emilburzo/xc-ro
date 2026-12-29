@@ -27,7 +27,10 @@
     "recharts": "^3.7.0"
   },
   "overrides": {
-    "@swc/helpers": "0.5.15"
+    "@swc/helpers": "0.5.15",
+    "glob@^10": {
+      "minimatch": "^11.0.8"
+    }
   },
   "devDependencies": {
     "@playwright/test": "^1.58.2",
