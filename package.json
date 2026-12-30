@@ -21,7 +21,7 @@
     "lru-cache": "^11.3.6",
     "next": "^16.4.6",
     "next-intl": "^4.9.2",
-    "postgres": "^3.4.8",
+    "postgres": "^4.3.0",
     "react": "^19",
     "react-dom": "^19",
     "recharts": "^3.7.0"
