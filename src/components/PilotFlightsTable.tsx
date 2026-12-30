@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import { takeoffPath, flightPath, formatDuration, formatDistance, formatDate } from "@/lib/utils";
 
 interface PilotFlightRow {

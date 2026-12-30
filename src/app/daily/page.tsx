@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { getTranslations, getLocale } from "next-intl/server";
 import { getDailyFlights, getAdjacentFlightDays } from "@/lib/queries/daily";
 import { dailyPath, formatDay, parseDay, todayInRomania } from "@/lib/utils";

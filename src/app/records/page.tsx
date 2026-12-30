@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { getTranslations, getLocale } from "next-intl/server";
-import Link from "next/link";
+import Link from "@/components/Link";
 import {
   getCachedAllTimeRecords,
   getCachedCategoryRecords,

@@ -153,6 +153,7 @@ src/
 │   └── records/page.tsx    # Records & fun stats
 ├── components/
 │   ├── Nav.tsx             # Responsive nav with mobile hamburger
+│   ├── Link.tsx            # next/link without prefetching
 │   ├── SortHeader.tsx      # Reusable sortable column header
 │   ├── LanguageToggle.tsx  # RO/EN cookie toggle
 │   ├── SeasonHeatmap.tsx   # Month×Year heatmap (reused on home, takeoff, pilot)
@@ -238,6 +239,7 @@ playwright.config.ts         # Playwright configuration
 - Charts: all wrapped in `dynamic(() => import(...), { ssr: false })` — Recharts and Leaflet don't work with SSR
 - Leaflet maps: use raw `import("leaflet")` inside `useEffect`, fix default icons with `L.Icon.Default.mergeOptions`
 - Tables: client-side sorting/filtering with `useState`/`useMemo`, server-side data fetched in parent
+- Links: `@/components/Link`, never `next/link` (lint enforces it). Prefetching multiplies the requests of crawlers that run JavaScript (~30 per page)
 
 ### Adding a top-level page
 Besides `src/app/<route>/page.tsx` (with `generateMetadata` and a canonical URL), a new page touches:

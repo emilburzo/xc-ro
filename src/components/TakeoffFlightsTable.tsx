@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import { pilotPath, flightPath, formatDuration, formatDistance, formatDate } from "@/lib/utils";
 import type { FlightRow } from "@/lib/types";
 

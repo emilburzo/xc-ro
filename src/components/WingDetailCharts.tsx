@@ -2,7 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import dynamic from "next/dynamic";
-import Link from "next/link";
+import Link from "@/components/Link";
 import SeasonHeatmap from "./SeasonHeatmap";
 import { takeoffPath } from "@/lib/utils";
 

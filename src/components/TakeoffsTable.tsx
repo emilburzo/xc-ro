@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useMemo } from "react";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useTranslations, useLocale } from "next-intl";
 import { takeoffPath, formatDate, removeDiacritics } from "@/lib/utils";
 import SortHeader from "@/components/SortHeader";

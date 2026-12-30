@@ -24,6 +24,16 @@ const eslintConfig = [
     },
   },
   {
+    files: ["src/**"],
+    ignores: ["src/components/Link.tsx", "src/components/__tests__/Link.test.tsx"],
+    rules: {
+      "no-restricted-imports": [
+        "error",
+        { name: "next/link", message: "Use @/components/Link: it doesn't prefetch." },
+      ],
+    },
+  },
+  {
     files: ["**/*.cjs"],
     rules: {
       "@typescript-eslint/no-require-imports": "off",

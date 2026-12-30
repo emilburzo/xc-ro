@@ -2,7 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-import Link from "next/link";
+import Link from "@/components/Link";
 import dynamic from "next/dynamic";
 import { useTranslations, useLocale } from "next-intl";
 import { pilotPath, takeoffPath, flightPath, formatDuration, formatDistance, formatDate } from "@/lib/utils";
